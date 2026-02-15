@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Para ti, mi amor." />
+  <title>Para ti, mi amor ❤️</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Favicon corazón -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>" />
+</head>
+<body>
+
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header class="site-header" id="header">
+    <nav class="nav">
+      <a href="#inicio" class="nav-brand">❤️</a>
+      <ul class="nav-links">
+        <li><a href="#carta">Carta</a></li>
+        <li><a href="#libro">Álbum</a></li>
+        <li><a href="#galeria">Galería</a></li>
+      </ul>
+      <button class="btn-theme" id="btnTheme" aria-label="Cambiar tema" title="Modo noche">
+        <span class="theme-icon" aria-hidden="true">🌙</span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="inicio">
+    <div class="hero-particles" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="hero-pretitle">Para mi gordita bella</p>
+      <h1 class="hero-title">Feliz Día del Amor<br /><span class="gold">&amp; del Cariño</span></h1>
+      <p class="hero-subtitle">Cada momento contigo es mi lugar favorito.</p>
+      <div class="hero-date">
+        <span class="hero-badge">14 &bull; Febrero &bull; 2026</span>
+      </div>
+      <a href="#carta" class="hero-cta" aria-label="Leer la carta">
+        <span>Leer tu carta</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+      </a>
+    </div>
+    <!-- Corazones flotantes decorativos -->
+    <div class="floating-hearts" aria-hidden="true">
+      <span class="fh fh-1">♥</span>
+      <span class="fh fh-2">♥</span>
+      <span class="fh fh-3">♥</span>
+      <span class="fh fh-4">♥</span>
+      <span class="fh fh-5">♥</span>
+      <span class="fh fh-6">♥</span>
+      <span class="fh fh-7">♥</span>
+    </div>
+  </section>
+
+  <!-- ===================== CARTA / PERGAMINO ===================== -->
+  <section class="section section--carta" id="carta">
+    <div class="section-header">
+      <span class="section-icon" aria-hidden="true">💌</span>
+      <h2 class="section-title">Mi carta para ti</h2>
+      <p class="section-sub">Cada palabra escrita con todo mi corazón</p>
+    </div>
+
+    <article class="paper" role="article" aria-label="Carta de amor">
+      <div class="paper-texture" aria-hidden="true"></div>
+      <div class="paper-content">
+        <p class="paper-saludo">Mi amorcito:</p>
+
+        <p>Te estoy escribiendo esta carta un poquito tarde, pero es para que mañana despiertes con una linda sorpresa.</p>
+
+        <p>Quiero decirte lo muchísimo que te amo y agradecerte por todo lo que aportas a mi vida. Sé que muchas veces no soy el mejor novio, que no siempre tengo la mejor actitud o que no soy el más detallista… y es porque a veces soy algo bruto, jaja. Pero mi amor por ti es infinito e incondicional.</p>
+
+        <p>No sé qué haría sin ti. Sin duda te convertiste en un pilar muy importante en mi vida. Desde aquel <strong>2022</strong> en que empezamos a hablar y a conocernos mejor, supe que tenías algo distinto. Tal vez en ese momento no supe reconocerlo como debía, y me tardé en corresponderte como merecías… pero si tuviera que repetir toda nuestra historia para llegar exactamente al punto en el que estamos hoy, lo haría sin dudarlo ni un segundo.</p>
+
+        <p>Eres mi motivación diaria, mi pensamiento constante. Eres todo lo que quiero y necesito: la paz al final del día y la alegría al comenzarlo. Desde <strong>julio de 2025</strong> que decidimos caminar juntos oficialmente, cada <strong>15</strong> se ha convertido en un pequeño recordatorio de lo afortunado que soy por tenerte.</p>
+
+        <p>Te hice una promesa cuando nos hicimos novios y planeo cumplirla. Te voy a amar con todo lo que tengo, voy a luchar para que siempre estemos bien y para que nuestra relación siga creciendo y evolucionando. Me hace inmensamente feliz saber que estamos viviendo experiencias hermosas juntos, y eso no lo cambiaría por nada.</p>
+
+        <p>Gracias por tu paciencia, por tu amor y hasta por esos momentos en los que solo dices <em class="gold">"ya pueees"</em> y todo vuelve a estar bien.</p>
+
+        <p class="paper-cierre">Te amo con todo mi corazón, gordita bella.<br />
+        Feliz Día del Amor, del Cariño y de todo lo que somos.</p>
+
+        <p class="paper-firma">GRACIAS, PRECIOSA. TE AMO ❤️</p>
+      </div>
+      <!-- Sello decorativo -->
+      <div class="paper-seal" aria-hidden="true">
+        <span>❤️</span>
+      </div>
+    </article>
+  </section>
+
+  <!-- ===================== LIBRO / FLIPBOOK ===================== -->
+  <section class="section section--libro" id="libro">
+    <div class="section-header">
+      <span class="section-icon" aria-hidden="true">📖</span>
+      <h2 class="section-title">Nuestro Álbum</h2>
+      <p class="section-sub">Cada página cuenta nuestra historia</p>
+    </div>
+
+    <div class="book-wrapper">
+      <div class="book" id="bookContainer">
+        <!-- Las páginas se generan dinámicamente con JS -->
+      </div>
+
+      <div class="book-controls">
+        <button class="book-btn book-btn--prev" id="bookPrev" aria-label="Página anterior" disabled>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <span class="book-counter" id="bookCounter">1 / 30</span>
+        <button class="book-btn book-btn--next" id="bookNext" aria-label="Página siguiente">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALERÍA ===================== -->
+  <section class="section section--galeria" id="galeria">
+    <div class="section-header">
+      <span class="section-icon" aria-hidden="true">📸</span>
+      <h2 class="section-title">Nuestra Galería</h2>
+      <p class="section-sub">30 momentos que atesoro</p>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+      <!-- Se genera dinámicamente con JS -->
+    </div>
+  </section>
+
+  <!-- ===================== LIGHTBOX ===================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de fotos" hidden>
+    <div class="lightbox-overlay" id="lightboxOverlay"></div>
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <button class="lightbox-nav lightbox-nav--prev" id="lightboxPrev" aria-label="Anterior">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <div class="lightbox-body">
+        <img class="lightbox-img" id="lightboxImg" src="" alt="" />
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+        <span class="lightbox-counter" id="lightboxCounter"></span>
+      </div>
+      <button class="lightbox-nav lightbox-nav--next" id="lightboxNext" aria-label="Siguiente">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer-hearts" aria-hidden="true">❤️ ❤️ ❤️</div>
+    <p class="footer-text">Hecho con todo mi amor para ti, amorcito</p>
+    <p class="footer-date">Febrero 2026 &bull; Nuestra historia continúa…</p>
+  </footer>
+
+  <!-- ===================== TOAST ===================== -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span class="toast-text" id="toastText"></span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
